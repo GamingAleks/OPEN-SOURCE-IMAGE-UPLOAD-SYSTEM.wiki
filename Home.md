@@ -1,0 +1,2 @@
+Welcome to the OPEN-SOURCE-IMAGE-UPLOAD-SYSTEM wiki!
+Silly idea of me, The concept is very easy.. but my main thinking process that's going on now.. How do I integrate each dimension of the coding process and create the thing I programmed in my mind.
